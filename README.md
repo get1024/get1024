@@ -1,36 +1,25 @@
+# RyanJoy
 
-<div id="header" align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=25&duration=3000&pause=1500&color=F39415&center=true&vCenter=true&width=435&lines=Hi+there%2C+I'm+RyanJoy+%EF%BC%81%F0%9F%91%8B" alt="Typing SVG" />
-</div>
+**Computer vision · Software engineering · Creative technology**
 
-<img align="right" width="450" src="https://github-readme-stats-ten-iota-23.vercel.app/api?username=get1024&show_icons=true&rank_icon=default&theme=transparent&hide_border=true&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage&title_color=F39415&icon_color=FF933D&text_color=FFC83D"/>
+Master’s student at ShanghaiTech University. I work on visual perception and anomaly detection, and build tools for research and everyday workflows.
 
-I am a master's student from China who enjoys all interesting projects and hopes to create some influential open source projects.
+[Blog](https://blog.ryanjoy.top/) · [Talks](https://talks.ryanjoy.top/) · [ORCID](https://orcid.org/0009-0008-6230-8867) · [Email](mailto:ryanjoy2002@gmail.com)
 
-- 💻 Full stack developer.
-- 💗 Love creating things.
-- 💬 Please feel free to ask me any questions [here](https://github.com/get1024/get1024/issues).
-- 👋 BTW, DM to me are also welcome.
-- 📈 Self-growth addict.
+## Selected projects
 
----
+**[AnomaSlice](https://github.com/get1024/AnomaSlice)** — A desktop tool for industrial image annotation, inspection and dataset preparation.
 
-| [Blog](https://blog.ryanjoy.top) | [Twitter/X](https://x.com/RyanJoy2002) | [Telegram](https://t.me/RyanJoy2002) | [Email](mailto:ryanjoy2002@gmail.com) | [Talks](https://talks.ryanjoy.top/) |
-|:-:|:-:|:-:|:-:|:-:|
+**[Winstinct](https://github.com/get1024/Winstinct)** — A keyboard-first launcher and productivity toolkit for Windows.
 
----
+**[PaperManager](https://github.com/get1024/PaperManager)** — A native macOS workspace for managing research papers, notes and citations.
 
-<p align="center">
-  <a>
-    <img src="https://skillicons.dev/icons?i=ts,js,html,css,vue,vite,vitest,py,cpp,cs,cmake,go,java,md,qt,threejs,mysql,nodejs,npm,pnpm,cloudflare,git,notion,obsidian,powershell,blender,apple,latex," />
-  </a>
-</p><br/>
+**[Paper Reading](https://get1024.github.io/paper-reading/)** — Bilingual reading notes and visual explanations of research papers.
 
-<!-- [<img src="/metrics.plugin.activity.svg" align="left" width="390"  />](#) -->
-[<img src="/metrics.plugin.calendar.full.svg" align="right" width="390"  />](#)
-[<img src="/metrics.plugin.isocalendar.fullyear.svg" align="left" width="390" />](#)
+## Research & creative work
 
-<!-- [<img src="/metrics.plugin.habits.charts.svg" align="right" width="390" />](#) -->
-[<img src="/metrics.plugin.reactions.svg" align="right" width="390" />](#)
+**[Breaking the Rigid Prior](https://arxiv.org/abs/2604.26868)** · ACM Multimedia 2026  
+A collaborative study of articulated 3D anomaly detection.
 
-<img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=get1024&theme=darcula" width="100%" />
+**[C/Si: The Humanity Track](https://ars.electronica.art/negotiatinghumanity/en/view/c-si-the-humanity-track-37c38ddb450c8162a761e634a807c618/)** · Ars Electronica 2026  
+An interactive game installation exploring the trade-offs between technological convenience and human agency.
