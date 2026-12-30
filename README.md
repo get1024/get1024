@@ -1,20 +1,24 @@
 # RyanJoy
 
-**Computer vision · Software engineering · Creative technology**
+**Computer vision · Machine learning · Creative technology**
 
-Master’s student at ShanghaiTech University. I work on visual perception and anomaly detection, and build tools for research and everyday workflows.
+Master’s student exploring panoramic vision, 3D model rendering, visual anomaly detection, and vision-language model post-training and distillation. I also build software for research and everyday workflows.
 
 [Blog](https://blog.ryanjoy.top/) · [Talks](https://talks.ryanjoy.top/) · [ORCID](https://orcid.org/0009-0008-6230-8867) · [Email](mailto:ryanjoy2002@gmail.com)
 
-## Selected projects
+## Active projects
 
+<sub>Ranked by non-bot, non-merge commits in the past 30 days · refreshed daily</sub>
+
+<!-- ACTIVE_PROJECTS:START -->
 **[AnomaSlice](https://github.com/get1024/AnomaSlice)** — A desktop tool for industrial image annotation, inspection and dataset preparation.
 
 **[Winstinct](https://github.com/get1024/Winstinct)** — A keyboard-first launcher and productivity toolkit for Windows.
 
-**[PaperManager](https://github.com/get1024/PaperManager)** — A native macOS workspace for managing research papers, notes and citations.
+**[Paper Reading](https://github.com/get1024/paper-reading)** — Bilingual reading notes and visual explanations of research papers.
 
-**[Paper Reading](https://get1024.github.io/paper-reading/)** — Bilingual reading notes and visual explanations of research papers.
+**[Clash Rules](https://github.com/get1024/clash-rules)** — Clash Verge Rev routing rules and Windows migration scripts.
+<!-- ACTIVE_PROJECTS:END -->
 
 ## Research & creative work
 

@@ -1,79 +1,46 @@
-name: Metrics
+name: Refresh active projects
+
 on:
-  # Schedule daily updates
-  schedule: [{cron: "0 0 * * *"}]
-  # (optional) Run workflow manually
+  schedule:
+    - cron: "17 1 * * *"
   workflow_dispatch:
-  # (optional) Run workflow when pushing on master/main
-  push: {branches: ["master", "main"]}
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/Metrics.yml"
+      - "scripts/update_active_projects.py"
+      - "scripts/test_active_projects.py"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-active-projects
+  cancel-in-progress: false
+
 jobs:
-  github-metrics:
+  refresh:
     runs-on: ubuntu-latest
-    permissions:
-      contents: write
+    timeout-minutes: 5
     steps:
-
-      - name: Full-year calendar
-        uses: lowlighter/metrics@latest
+      - name: Check out profile repository
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
-          filename: metrics.plugin.isocalendar.fullyear.svg
-          token: ${{ secrets.METRICS_TOKEN }}
-          plugin_isocalendar: yes
-          plugin_isocalendar_duration: full-year
-
-      - name: Mildly interesting facts
-        uses: lowlighter/metrics@latest
-        with:
-          filename: metrics.plugin.habits.facts.svg
-          token: ${{ secrets.METRICS_TOKEN }}
-          base: ""
-          plugin_habits: yes
-          plugin_habits_facts: yes
-          plugin_habits_charts: no
-          config_timezone: Asia/Shanghai
-
-      - name: Recent activity charts
-        uses: lowlighter/metrics@latest
-        with:
-          filename: metrics.plugin.habits.charts.svg
-          token: ${{ secrets.METRICS_TOKEN }}
-          base: ""
-          plugin_habits: yes
-          plugin_habits_facts: no
-          plugin_habits_charts: yes
-          plugin_habits_charts_type: graph
-          plugin_habits_languages_limit: 8
-          config_timezone: Asia/Shanghai
-
-      - name: Full history calendar
-        uses: lowlighter/metrics@latest
-        with:
-          filename: metrics.plugin.calendar.full.svg
-          token: ${{ secrets.METRICS_TOKEN }}
-          base: ""
-          plugin_calendar: yes
-          plugin_calendar_limit: 0
-
-      - name: Recent activity
-        uses: lowlighter/metrics@latest
-        with:
-          filename: metrics.plugin.activity.svg
-          token: ${{ secrets.METRICS_TOKEN }}
-          base: ""
-          plugin_activity: yes
-          plugin_activity_visibility: all
-          plugin_activity_limit: 40
-          plugin_activity_days: 365
-          plugin_activity_timestamps: yes
-          plugin_activity_filter: all
-
-      - name: Comment reactions
-        uses: lowlighter/metrics@latest
-        with:
-          filename: metrics.plugin.reactions.svg
-          token: ${{ secrets.METRICS_TOKEN }}
-          base: ""
-          plugin_reactions: yes
-          plugin_reactions_limit: 1000
-          plugin_reactions_details: percentage
-          plugin_reactions_display: relative
+          ref: main
+      - name: Test ranking and section replacement
+        run: python3 -m unittest discover -s scripts -p 'test_active_projects.py'
+      - name: Refresh the active-projects section
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/update_active_projects.py
+      - name: Commit only if the rendered list changed
+        run: |
+          git add -- README.md
+          if git diff --cached --quiet; then
+            echo "No change to the profile."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh active projects"
+          git push origin HEAD:main
