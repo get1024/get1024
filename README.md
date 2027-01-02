@@ -16,8 +16,6 @@ Master’s student exploring panoramic vision, 3D model rendering, visual anomal
 **[Winstinct](https://github.com/get1024/Winstinct)** — A keyboard-first launcher and productivity toolkit for Windows.
 
 **[Paper Reading](https://github.com/get1024/paper-reading)** — Bilingual reading notes and visual explanations of research papers.
-
-**[Clash Rules](https://github.com/get1024/clash-rules)** — Clash Verge Rev routing rules and Windows migration scripts.
 <!-- ACTIVE_PROJECTS:END -->
 
 ## Research & creative work
